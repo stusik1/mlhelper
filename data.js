@@ -1,6 +1,6 @@
 window.MLBB_DATA =
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "version": "1.0",
   "heroes": [
     {
